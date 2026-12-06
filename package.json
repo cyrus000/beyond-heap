@@ -17,13 +17,14 @@
     "node": ">=24.15.0"
   },
   "scripts": {
+    "preinstall": "node scripts/patch-node-gyp.js",
     "build": "node-gyp rebuild",
     "install": "node-gyp rebuild",
     "test": "node --test",
     "bench": "node bench/run.js",
     "bench:megahash": "node --expose-gc bench/megahash.js",
     "bench:fallback": "node --expose-gc bench/key-fallback.js",
-    "lint": "node --check index.js && node --check bench/run.js && node --check bench/megahash.js && node --check bench/key-fallback.js && node --check test/basic.test.js"
+    "lint": "node --check index.js && node --check bench/run.js && node --check bench/megahash.js && node --check bench/key-fallback.js && node --check test/basic.test.js && node --check scripts/patch-node-gyp.js"
   },
   "dependencies": {
     "node-addon-api": "^8.3.1"
