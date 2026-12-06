@@ -1,8 +1,18 @@
 {
   "name": "beyond-heap",
   "version": "1.0.0",
-  "description": "Experimental native off-heap key-value store for Node.js",
+  "description": "Native off-V8-heap key-value store for Node.js with zero-copy binary reads",
   "license": "MIT",
+  "keywords": [
+    "node.js",
+    "native-addon",
+    "off-heap",
+    "key-value-store",
+    "hash-map",
+    "buffer",
+    "zero-copy",
+    "external-memory"
+  ],
   "main": "index.js",
   "types": "index.d.ts",
   "files": [
