@@ -1,0 +1,36 @@
+{
+  "name": "beyond-heap",
+  "version": "1.0.0",
+  "description": "Experimental native off-heap key-value store for Node.js",
+  "license": "MIT",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "binding.gyp",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node-gyp rebuild",
+    "install": "node-gyp rebuild",
+    "test": "node --test",
+    "bench": "node bench/run.js",
+    "bench:megahash": "node --expose-gc bench/megahash.js",
+    "bench:fallback": "node --expose-gc bench/key-fallback.js",
+    "lint": "node --check index.js && node --check bench/run.js && node --check bench/megahash.js && node --check bench/key-fallback.js && node --check test/basic.test.js"
+  },
+  "dependencies": {
+    "node-addon-api": "^8.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "node-gyp": "^11.2.0"
+  },
+  "gypfile": true
+}

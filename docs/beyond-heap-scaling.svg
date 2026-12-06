@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+  <title id="title">Beyond Heap insert and get throughput at scale</title>
+  <desc id="desc">Median operations per second for ideal and standard workloads at one and two million entries. Insert and zero-copy get are shown separately.</desc>
+  <rect width="1000" height="460" rx="18" fill="#f7f9fc"/>
+  <text x="48" y="52" fill="#13233f" font-family="system-ui, sans-serif" font-size="27" font-weight="700">Beyond Heap · matched workload scaling</text>
+  <text x="48" y="80" fill="#5b6b83" font-family="system-ui, sans-serif" font-size="15">Median throughput · millions of operations per second · scale 0–6M</text>
+  <rect x="690" y="65" width="15" height="15" rx="3" fill="#4778df"/><text x="713" y="78" fill="#33445e" font-family="system-ui, sans-serif" font-size="14">Insert</text>
+  <rect x="790" y="65" width="15" height="15" rx="3" fill="#16a085"/><text x="813" y="78" fill="#33445e" font-family="system-ui, sans-serif" font-size="14">Zero-copy get</text>
+  <g stroke="#dce3ed" stroke-width="1">
+    <line x1="250" y1="112" x2="250" y2="382"/><line x1="340" y1="112" x2="340" y2="382"/>
+    <line x1="430" y1="112" x2="430" y2="382"/><line x1="520" y1="112" x2="520" y2="382"/>
+    <line x1="610" y1="112" x2="610" y2="382"/><line x1="700" y1="112" x2="700" y2="382"/>
+    <line x1="790" y1="112" x2="790" y2="382"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="#33445e">
+    <text x="48" y="153" font-weight="600">Ideal · 1M</text>
+    <rect x="250" y="128" width="477" height="24" rx="5" fill="#4778df"/><text x="737" y="145">5.30</text>
+    <rect x="250" y="156" width="262" height="24" rx="5" fill="#16a085"/><text x="522" y="173">2.91</text>
+    <text x="48" y="213" font-weight="600">Standard · 1M</text>
+    <rect x="250" y="188" width="369" height="24" rx="5" fill="#4778df"/><text x="629" y="205">4.10</text>
+    <rect x="250" y="216" width="239" height="24" rx="5" fill="#16a085"/><text x="498" y="233">2.66</text>
+    <text x="48" y="273" font-weight="600">Ideal · 2M</text>
+    <rect x="250" y="248" width="443" height="24" rx="5" fill="#4778df"/><text x="703" y="265">4.93</text>
+    <rect x="250" y="276" width="248" height="24" rx="5" fill="#16a085"/><text x="508" y="293">2.76</text>
+    <text x="48" y="333" font-weight="600">Standard · 2M</text>
+    <rect x="250" y="308" width="346" height="24" rx="5" fill="#4778df"/><text x="606" y="325">3.84</text>
+    <rect x="250" y="336" width="227" height="24" rx="5" fill="#16a085"/><text x="487" y="353">2.52</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="13" fill="#687991">
+    <text x="246" y="405">0</text><text x="335" y="405">1</text><text x="425" y="405">2</text>
+    <text x="515" y="405">3</text><text x="605" y="405">4</text><text x="695" y="405">5</text>
+    <text x="785" y="405">6M ops/s</text>
+  </g>
+  <text x="48" y="440" fill="#687991" font-family="system-ui, sans-serif" font-size="13">Apple M4 · Node 26.13.1 · one warmup · 5 measured trials at each size</text>
+</svg>
