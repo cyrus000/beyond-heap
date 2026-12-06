@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="810" viewBox="0 0 1000 810" role="img" aria-labelledby="title desc">
+  <title id="title">Beyond Heap throughput by operation</title>
+  <desc id="desc">Median operations per second at 100 thousand entries on Apple M4 with Node 26.13.1. Regular and batch operations use separate scales.</desc>
+  <rect width="1000" height="810" rx="18" fill="#f7f9fc"/>
+  <text x="48" y="52" fill="#13233f" font-family="system-ui, sans-serif" font-size="27" font-weight="700">Beyond Heap · 100K entries</text>
+  <text x="48" y="80" fill="#5b6b83" font-family="system-ui, sans-serif" font-size="15">Median throughput · millions of operations per second</text>
+  <text x="48" y="121" fill="#13233f" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Single-operation API · scale 0–12M ops/s</text>
+  <g font-family="system-ui, sans-serif" font-size="15">
+    <text x="48" y="160" fill="#33445e">Insert</text><rect x="240" y="143" width="293" height="23" rx="6" fill="#4778df"/><text x="544" y="160" fill="#13233f" font-weight="600">6.75M</text>
+    <text x="48" y="199" fill="#33445e">Overwrite</text><rect x="240" y="182" width="267" height="23" rx="6" fill="#4778df"/><text x="518" y="199" fill="#13233f" font-weight="600">6.16M</text>
+    <text x="48" y="238" fill="#33445e">Successful lookup</text><rect x="240" y="221" width="308" height="23" rx="6" fill="#4778df"/><text x="559" y="238" fill="#13233f" font-weight="600">7.11M</text>
+    <text x="48" y="277" fill="#33445e">Miss lookup</text><rect x="240" y="260" width="396" height="23" rx="6" fill="#4778df"/><text x="647" y="277" fill="#13233f" font-weight="600">9.14M</text>
+    <text x="48" y="316" fill="#33445e">Successful has</text><rect x="240" y="299" width="437" height="23" rx="6" fill="#4778df"/><text x="688" y="316" fill="#13233f" font-weight="600">10.09M</text>
+    <text x="48" y="355" fill="#33445e">Miss has</text><rect x="240" y="338" width="384" height="23" rx="6" fill="#4778df"/><text x="635" y="355" fill="#13233f" font-weight="600">8.87M</text>
+    <text x="48" y="394" fill="#33445e">Delete</text><rect x="240" y="377" width="280" height="23" rx="6" fill="#4778df"/><text x="531" y="394" fill="#13233f" font-weight="600">6.46M</text>
+    <text x="48" y="433" fill="#33445e">Buffer lookup</text><rect x="240" y="416" width="101" height="23" rx="6" fill="#4778df"/><text x="352" y="433" fill="#13233f" font-weight="600">2.33M</text>
+  </g>
+  <line x1="48" y1="465" x2="952" y2="465" stroke="#d8e0ec"/>
+  <text x="48" y="500" fill="#13233f" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Batch string API · scale 0–12M ops/s</text>
+  <g font-family="system-ui, sans-serif" font-size="15">
+    <text x="48" y="540" fill="#33445e">setMany</text><rect x="240" y="523" width="314" height="23" rx="6" fill="#16a085"/><text x="565" y="540" fill="#13233f" font-weight="600">7.23M</text>
+    <text x="48" y="579" fill="#33445e">getMany</text><rect x="240" y="562" width="281" height="23" rx="6" fill="#16a085"/><text x="532" y="579" fill="#13233f" font-weight="600">6.48M</text>
+  </g>
+  <line x1="48" y1="610" x2="952" y2="610" stroke="#d8e0ec"/>
+  <text x="48" y="645" fill="#13233f" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Packed-record API · scale 0–75M ops/s</text>
+  <g font-family="system-ui, sans-serif" font-size="15">
+    <text x="48" y="685" fill="#33445e">Packed insert</text><rect x="240" y="668" width="498" height="23" rx="6" fill="#16a085"/><text x="749" y="685" fill="#13233f" font-weight="600">71.89M</text>
+    <text x="48" y="724" fill="#33445e">Packed lookup</text><rect x="240" y="707" width="475" height="23" rx="6" fill="#16a085"/><text x="726" y="724" fill="#13233f" font-weight="600">68.63M</text>
+    <text x="48" y="763" fill="#33445e">Packed has</text><rect x="240" y="746" width="489" height="23" rx="6" fill="#16a085"/><text x="740" y="763" fill="#13233f" font-weight="600">70.60M</text>
+  </g>
+</svg>
