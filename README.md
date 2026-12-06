@@ -36,7 +36,7 @@ constraint; otherwise use `Map`.
 
 ## Requirements
 
-- Node.js 20 or newer
+- Node.js 24.15 or newer
 - A C++17 compiler and Python 3 (required by `node-gyp`)
 
 ## Install and build

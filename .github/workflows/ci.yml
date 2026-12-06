@@ -9,9 +9,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # node-gyp 11 cannot detect the Visual Studio 2026 image on windows-latest.
-        os: [ubuntu-latest, macos-latest, windows-2022]
-        node: [20, 22, 24, 26]
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        node: [24, 26]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
