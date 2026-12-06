@@ -1,13 +1,12 @@
 # Beyond Heap
 
-An experimental native, off-V8-heap key-value store for Node.js. Beyond Heap is
-intended for large binary datasets where keeping stored payloads outside the
-V8 heap and getting zero-copy Buffer views matter more than raw map speed.
+Beyond Heap is a native, off-V8-heap key-value store for Node.js intended for
+large binary datasets where keeping stored payloads outside the V8 heap and
+getting zero-copy Buffer views matter more than raw map speed.
 
-> **Status:** early development. The first implementation is a single-process,
-> single-threaded prototype using a native C++ hash table. It is not yet a
-> production database; benchmark results are workload-specific and do not imply
-> a universal performance advantage.
+> **Status:** single-process, single-threaded native C++ hash table. It is an
+> in-memory store, not a persistent database; benchmark results are
+> workload-specific and do not imply a universal performance advantage.
 
 ## Why use Beyond Heap?
 
@@ -98,7 +97,7 @@ and old values retained by returned buffers are not included. Use `getCopy()`
 when an independent Buffer is preferred; mutations to that result do not affect
 the stored value. Call `close()` when finished. Operations after `close()` throw.
 
-This prototype stores entries outside the V8 heap, but returned values and
+Beyond Heap stores entries outside the V8 heap, but returned values and
 input arguments still use JavaScript memory. Native allocation is not a promise
 that the operating system has enough RAM or virtual address space.
 
