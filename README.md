@@ -53,12 +53,15 @@ const { BeyondMap } = require('beyond-heap');
 
 const store = new BeyondMap();
 store.set('user:123', Buffer.from('hello'));
+store.set('user:123:name', 'Ada');
 
 console.log(store.get('user:123')); // <Buffer 68 65 6c 6c 6f>
+console.log(store.get('user:123:name')); // 'Ada'
 console.log(store.has('user:123')); // true
 console.log(store.memoryUsage());
 
 store.delete('user:123');
+store.delete('user:123:name');
 store.clear();
 store.close();
 ```
