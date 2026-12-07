@@ -1,6 +1,6 @@
 {
   "name": "beyond-heap",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Native off-V8-heap key-value store for Node.js with zero-copy binary reads",
   "license": "MIT",
   "keywords": [
@@ -20,6 +20,7 @@
     "index.d.ts",
     "binding.gyp",
     "src",
+    "scripts/patch-node-gyp.js",
     "README.md",
     "LICENSE"
   ],
